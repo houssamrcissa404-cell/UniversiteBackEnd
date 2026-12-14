@@ -2,7 +2,6 @@ namespace UniversiteDomain.Entities;
 
 public class Note
 {
-    public long Id { get; set; }
     public long EtudiantId { get; set; }
     public long UeId { get; set; }
     public decimal Valeur { get; set; }

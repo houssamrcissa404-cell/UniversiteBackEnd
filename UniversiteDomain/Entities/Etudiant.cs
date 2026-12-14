@@ -9,7 +9,7 @@ public class Etudiant
     public string Email { get; set; } = string.Empty;
 
     public Parcours? ParcoursSuivi { get; set; }
-    public List<Note> Notes { get; set; } = [];
+    public List<Note> NotesObtenues { get; set; } = [];
 
     public override string ToString()
     {
