@@ -7,6 +7,8 @@ namespace UniversiteDomain.UseCases.ParcoursUseCases.EtudiantDansParcours;
 
 public class AddEtudiantDansParcoursUseCase(IRepositoryFactory factory)
 {
+    public bool IsAuthorized(IEnumerable<string> roles) => UniversiteDomain.Entities.Roles.PeutGerer(roles);
+
     public Task<Parcours> ExecuteAsync(Parcours parcours, Etudiant etudiant) =>
         ExecuteAsync(parcours.Id, etudiant.Id);
 

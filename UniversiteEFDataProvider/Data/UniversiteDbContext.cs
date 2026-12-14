@@ -1,9 +1,11 @@
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using UniversiteEFDataProvider.Entities;
 using UniversiteDomain.Entities;
 
 namespace UniversiteEFDataProvider.Data;
 
-public class UniversiteDbContext(DbContextOptions<UniversiteDbContext> options) : DbContext(options)
+public class UniversiteDbContext(DbContextOptions<UniversiteDbContext> options) : IdentityDbContext<UniversiteUser, UniversiteRole, string>(options)
 {
     public DbSet<Etudiant> Etudiants => Set<Etudiant>();
     public DbSet<Parcours> Parcours => Set<Parcours>();
@@ -13,6 +15,10 @@ public class UniversiteDbContext(DbContextOptions<UniversiteDbContext> options) 
     protected override void OnModelCreating(ModelBuilder model)
     {
         base.OnModelCreating(model);
+        model.Entity<UniversiteUser>()
+            .HasOne(x => x.Etudiant).WithOne()
+            .HasForeignKey<UniversiteUser>(x => x.EtudiantId)
+            .OnDelete(DeleteBehavior.Cascade);
 
         model.Entity<Etudiant>(e =>
         {

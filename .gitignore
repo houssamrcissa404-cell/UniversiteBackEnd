@@ -493,4 +493,4 @@ FodyWeavers.xsd
 # End of https://www.toptal.com/developers/gitignore/api/dotnetcore,rider,visualstudio
 
 # Base SQLite du profil de demonstration
-UniversiteRestApi/universite-demo.db*
+UniversiteRestApi/universite-demo*.db*

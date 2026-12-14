@@ -18,7 +18,7 @@
         "ASPNETCORE_ENVIRONMENT": "Development",
         "Database__Provider": "Sqlite",
         "Database__SeedDemoData": "true",
-        "ConnectionStrings__SqliteConnection": "Data Source=universite-demo.db"
+        "ConnectionStrings__SqliteConnection": "Data Source=universite-demo-ch7.db"
       }
     }
   }

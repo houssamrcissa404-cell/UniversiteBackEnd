@@ -11,6 +11,11 @@ public class EtudiantRepository(UniversiteDbContext context) : Repository<Etudia
 
     public override Task<Etudiant?> FindAsync(long id) => Query.SingleOrDefaultAsync(e => e.Id == id);
 
+    public Task<Etudiant?> FindEtudiantCompletAsync(long id) => Set.AsNoTracking()
+        .Include(e => e.ParcoursSuivi)
+        .Include(e => e.NotesObtenues).ThenInclude(n => n.Ue)
+        .SingleOrDefaultAsync(e => e.Id == id);
+
     public async Task AffecterParcoursAsync(long idEtudiant, long idParcours)
     {
         var etudiant = await Set.FindAsync(idEtudiant) ?? throw new KeyNotFoundException($"Étudiant {idEtudiant} introuvable.");

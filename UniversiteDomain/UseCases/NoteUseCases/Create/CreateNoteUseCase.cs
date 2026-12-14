@@ -8,6 +8,8 @@ namespace UniversiteDomain.UseCases.NoteUseCases.Create;
 
 public class CreateNoteUseCase(IRepositoryFactory factory)
 {
+    public bool IsAuthorized(IEnumerable<string> roles) => UniversiteDomain.Entities.Roles.PeutGerer(roles);
+
     public async Task<Note> ExecuteAsync(long idEtudiant, long idUe, decimal valeur)
     {
         ArgumentNullException.ThrowIfNull(factory);

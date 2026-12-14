@@ -1,3 +1,7 @@
+# API Universite
+
+La version actuelle protege les routes etudiant par JWT : [voir le chapitre 7](Chapitre7.md).
+
 # Chapitre 5 : couche Entry Points
 
 L’API transmet les requêtes aux cas d’usage du Domain. Elle ne manipule pas directement les tables depuis les contrôleurs.
