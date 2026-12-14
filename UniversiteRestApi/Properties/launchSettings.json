@@ -1,0 +1,25 @@
+{
+  "profiles": {
+    "UniversiteRestApi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "UniversiteRestApi (demo SQLite)": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:5000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Database__Provider": "Sqlite",
+        "Database__SeedDemoData": "true",
+        "ConnectionStrings__SqliteConnection": "Data Source=universite-demo.db"
+      }
+    }
+  }
+}

@@ -16,6 +16,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteEFDataProvider", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteEFDataProviderTest", "UniversiteEFDataProviderTest\UniversiteEFDataProviderTest.csproj", "{7E1823F7-10CD-412E-97F6-1D43281E37FE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniversiteRestApi", "UniversiteRestApi\UniversiteRestApi.csproj", "{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -74,6 +76,18 @@ Global
 		{7E1823F7-10CD-412E-97F6-1D43281E37FE}.Release|x64.Build.0 = Release|Any CPU
 		{7E1823F7-10CD-412E-97F6-1D43281E37FE}.Release|x86.ActiveCfg = Release|Any CPU
 		{7E1823F7-10CD-412E-97F6-1D43281E37FE}.Release|x86.Build.0 = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|x64.Build.0 = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Debug|x86.Build.0 = Debug|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|x64.ActiveCfg = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|x64.Build.0 = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|x86.ActiveCfg = Release|Any CPU
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -83,5 +97,6 @@ Global
 		{805159DC-2ACC-47B7-8EFA-70C3F79418E8} = {14BC7863-E1C1-4D02-AE24-680333B3EF15}
 		{327F9D47-43E6-441C-AF4E-023E32B65F38} = {F6212326-F4C1-4F62-8A67-3437E85755F1}
 		{7E1823F7-10CD-412E-97F6-1D43281E37FE} = {14BC7863-E1C1-4D02-AE24-680333B3EF15}
+		{A7E07771-E0DD-425C-B295-CB8F61BA5EA3} = {33599C94-86A6-41E0-87A1-1B9C2A75E252}
 	EndGlobalSection
 EndGlobal

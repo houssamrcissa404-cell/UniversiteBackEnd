@@ -491,3 +491,6 @@ FodyWeavers.xsd
 # Additional files built by Visual Studio
 
 # End of https://www.toptal.com/developers/gitignore/api/dotnetcore,rider,visualstudio
+
+# Base SQLite du profil de demonstration
+UniversiteRestApi/universite-demo.db*
